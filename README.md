@@ -2,6 +2,13 @@
 
 A sophisticated 2D simulation of a hide-and-seek game featuring emergent AI behaviors, dynamic physics, and progressive difficulty levels. Built with React and Matter.js, this project explores how simple rules can lead to complex strategic interactions between autonomous agents.
 
+### Screenshots
+
+<img width="1356" height="941" alt="Screenshot at Mar 27 21-28-47" src="https://github.com/user-attachments/assets/5c2f9d10-7a98-4685-9951-f5c5bc10bd06" />
+<img width="1355" height="940" alt="Screenshot at Mar 27 21-30-13" src="https://github.com/user-attachments/assets/9bf4f5bc-ab23-44c1-99c8-6a97e32bee2a" />
+<img width="1355" height="938" alt="Screenshot at Mar 27 21-29-40" src="https://github.com/user-attachments/assets/66e9ebcf-a311-4b0c-80cc-da4454f163d9" />
+<img width="1356" height="942" alt="Screenshot at Mar 27 21-29-12" src="https://github.com/user-attachments/assets/4afea701-c945-4ef3-9784-6dbcb450112e" />
+
 ## Features
 
 - **Emergent AI Behaviors**: Agents (Hider and Seeker) use pathfinding and environmental awareness to achieve their goals.
