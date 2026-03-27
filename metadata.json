@@ -1,0 +1,5 @@
+{
+  "name": "Ghost in the Grid",
+  "description": "A 2D physics-based AI hide-and-seek simulation where agents use tools to hide or find each other.",
+  "requestFramePermissions": []
+}
